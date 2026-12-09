@@ -6,25 +6,25 @@ cask "lk" do
     end
   end
 
-  version "0.24.0"
+  version "0.25.0"
 
   on_macos do
     on_arm do
-      sha256 "b3bfe5e56f0390954bfe96a5bef232c485dab5019bb84b46c06680bc4355db17"
+      sha256 "ea297ea9ae857b39c2a39e67191d19d98eb5d0e7e821934949de0fe5829d79f2"
       url "https://github.com/linkanalabs/cli/releases/download/v#{version}/lk_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "ebf52cf9f376e912c835953edc9dab2d5c0a6cfcac271c31e03c0e625c9b290a"
+      sha256 "0d317ad11041de1350357c4628dca79a085e173f86d2aa0cd149bf18965a51fe"
       url "https://github.com/linkanalabs/cli/releases/download/v#{version}/lk_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "af6a0e76cd4dafb9487d2c772ae8576123df475740ff799d00b692f755d6c2ab"
+      sha256 "c8823ee0897b3faff2745c19bfd02321002997f1f5d687aaac155ce92114cfc3"
       url "https://github.com/linkanalabs/cli/releases/download/v#{version}/lk_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "abd91ade6653369a89ed4e26ec1b46c6d8c81cfc899920cbef5d4491759858f2"
+      sha256 "fa1ddaacb9b8a2e8d5c127d399477bf6d0bcefd1a1860d6544772c19b1bbcd27"
       url "https://github.com/linkanalabs/cli/releases/download/v#{version}/lk_#{version}_linux_amd64.tar.gz"
     end
   end
